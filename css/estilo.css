@@ -1,0 +1,44 @@
+#container{
+    width: 1024px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.card{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    border: #e0e0e0 1px solid;
+    margin-bottom: 16px;
+    
+}
+
+.img-card{
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+}
+
+
+.text-card{
+    width: 550px;
+}
+
+/*TUDO QUE FOR MENOR QUE 786PX */
+@media screen and (max-width: 786px){
+    .card{
+        flex-direction:column;
+        width: 100%;
+    
+    }
+    
+    .img-card{
+        width: 100%;
+    }
+
+    .text-card{
+        width: 100%;
+
+    }
+}
